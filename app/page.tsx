@@ -209,7 +209,7 @@ export default function Home() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-[1200px] px-3 pb-24 pt-4 sm:px-6">
+      <main className="mx-auto max-w-[1200px] px-3 pb-10 pt-4 sm:px-6">
         {/* Picker template */}
         <section className="no-print mb-4">
           <div className="mb-2 flex items-center justify-between gap-2">
@@ -351,6 +351,13 @@ export default function Home() {
           </div>
         </div>
       </main>
+
+      <footer className="no-print mx-auto max-w-[1200px] px-3 pb-8 text-center text-xs sm:px-6" style={{ color: "var(--muted)" }}>
+        Dibuat oleh{" "}
+        <a href="https://audhyno.vercel.app" className="underline underline-offset-2" target="_blank" rel="noopener">
+          Dude Audhyno Danarto
+        </a>
+      </footer>
 
       <PrintFrame html={showPrint ? buildPreviewHtml(data) : null} onClose={() => setShowPrint(false)} />
 
